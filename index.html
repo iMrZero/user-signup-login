@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Login</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="show">
+            <button class="show__login">Login</button>
+            <button class="show__signup">Sign Up</button>
+        </div>
+        <div class="login" id="login">
+            <div class="head">
+                <svg class="icon">
+                    <use href="./icon.svg">
+                </svg>
+                <h1>Sign in to your account</h1>
+            </div>
+            <div class="form">
+                <div class="form__group">
+                    <label for="email">Email Address</label>
+                    <input type="email" placeholder="you@gmail.com" id="email">
+                </div>
+                <div class="form__group">
+                    <label for="password">Password</label>
+                    <input type="password" placeholder="*********" id="password">
+                </div>
+                <div class="form__action">
+                    <label>
+                        <input type="checkbox">
+                        Remember Me
+                    </label>
+                    <p>Forget You Password</p>
+                </div>
+                <button class="form__login">Login</button>
+                <p class="from__redirect">don't hava account sign up</p>
+            </div>
+        </div>
+        <div class="signup login" id="signup">
+            <div class="head">
+                <svg class="icon">
+                    <use href="./icon.svg">
+                </svg>
+                <h1>create your account</h1>
+            </div>
+            <div class="form">
+                <div class="form__group">
+                    <label for="email">Full Name</label>
+                    <input name="name" required type="text" placeholder="Full Name" >
+                </div>
+                <div class="form__group">
+                    <label for="email">Email Address</label>
+                    <input name="email" required type="email" placeholder="Email Address" >
+                </div>
+                <div class="form__group">
+                    <label for="password">Password</label>
+                    <input name="password" required type="password" placeholder="Password" >
+                </div>
+                <div class="form__group">
+                    <label for="password">Password</label>
+                    <input name="re-password" required type="password" placeholder="Confirm Password" >
+                </div>
+                <button type="submit" class="signup-button">Sign Up</button>
+                <p>Already Have Account ? <a popovertarget="login" href="#login">Login</a> </p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

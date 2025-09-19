@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap");
+:root {
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-clr: #0f172a;
+    --primary-clr: #3b82f6;
+    --secondary-clr: #334155;
+    --input-clr: #1e293b;
+    --text-clr: #161616;
+    --clr: rgba(255, 255, 255, 0.9);
+  }
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-clr: #f8fafc;
+    --primary-clr: #3b82f6;
+    --secondary-clr: #c9cbd0;
+    --input-clr: #f3f4f6;
+    --text-clr: #f9fafb;
+    --clr: rgba(0, 0, 0, 0.9);
+  }
+}
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: "Roboto Slab", serif;
+  background-color: var(--bg-clr);
+  min-height: 100dvh;
+  align-content: center;
+}
+input,
+button {
+  border: none;
+  outline: none;
+}
+button {
+  background-color: var(--clr);
+  color: var(--secondary-clr);
+  padding: 1rem 3rem;
+  border-radius: 0.2rem;
+  cursor: pointer;
+}
+.container {
+  text-align: center;
+}
+.login {
+  border: none;
+  padding: 4rem;
+  width: 600px;
+  display: none;
+  place-self: center;
+  border-radius: 1rem;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+  & .head {
+    margin-bottom: 1.5rem;
+  }
+  & .icon {
+    width: 64px;
+    aspect-ratio: 1;
+    fill: var(--clr);
+  }
+}
+.form {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  & .form__group {
+    & label {
+      display: block;
+      text-align: left;
+      margin-bottom: 0.5rem;
+    }
+    & input {
+      background-color: var(--input-clr);
+      width: 100%;
+      border: 1px solid var(--secondary-clr);
+      padding: 0.8rem;
+      border-radius: 0.3rem;
+      font-size: 1rem;
+    }
+  }
+  & .form__action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+  & .from__redirect {
+    text-transform: capitalize;
+    font-size: 0.9rem;
+    color: #9f9f9f;
+  }
+  & .signup {
+    background-color: var(--primary-clr);
+    color: var(--text-clr);
+    font-size: 1rem;
+    font-weight: 600;
+  }
+}
+.signup {
+  padding: 0.5rem 4rem;
+  .icon {
+    fill: var(--primary-clr);
+  }
+  .form {
+    & input {
+      background-color: var(--text-clr);
+    }
+    & input.invalid {
+      border-color: rgb(255, 60, 1);
+    }
+  }
+}
+.open {
+  display: grid;
+}
